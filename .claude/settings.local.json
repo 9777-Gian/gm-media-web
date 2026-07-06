@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack --skip-install=false)",
+      "Read(//private/tmp/**)",
+      "Bash(rm -rf gm-media-scaffold)",
+      "Bash(npx --yes create-next-app@latest gm-media-scaffold --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Bash(npm run *)",
+      "Bash(ls -la \"/Users/gianmarcos/Desktop/GM Brand\" \"/Users/gianmarcos/Desktop/GM Media\" 2>&1)",
+      "Bash(cp \"/Users/gianmarcos/Desktop/GM Media/ChatGPT Image Feb 28, 2026, 02_11_53 PM.png\" \"/Users/gianmarcos/GM Media Web/public/brand/gm-mark.png\")",
+      "Bash(cp \"/Users/gianmarcos/Desktop/GM Media/ChatGPT Image Feb 28, 2026, 02_06_59 PM.png\" \"/Users/gianmarcos/GM Media Web/public/brand/gm-logo-full.png\")",
+      "Bash(cp \"/Users/gianmarcos/Desktop/GM Media/ChatGPT Image Feb 28, 2026, 02_09_31 PM.png\" \"/Users/gianmarcos/GM Media Web/public/brand/gm-icon-circle.png\")",
+      "Read(//Users/gianmarcos/Desktop/**)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
